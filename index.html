@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<title>Lin.dev — Portfolio</title>
+<meta name="description" content="Lin is a web developer creating landing pages, business websites, portfolio sites and e-commerce stores." />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="paper-bg"></div>
+<div class="grid-bg" id="gridBg"></div>
+<div class="grain"></div>
+<div id="progress"></div>
+<div id="cursor"></div>
+
+<header>
+  <nav class="nav" aria-label="Main">
+    <a class="logo" href="#top" aria-label="Lin.dev home"><span class="br">&lt;</span>Lin<span class="dot">.</span>dev<span class="br">/&gt;</span></a>
+    <div class="nav-links">
+      <a href="#work">Work</a>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <a class="cta-btn magnet" href="#contact">Start a project</a>
+  </nav>
+  <div class="header-rule"></div>
+</header>
+
+<main id="top">
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <canvas id="scene" aria-hidden="true"></canvas>
+    <div class="wrap" style="width:100%">
+      <div class="meta-row">
+        <div><b>Web Developer</b></div>
+        <div class="mid"><b>Selected Works</b><span>Landing · Business · Portfolio · E-commerce</span></div>
+        <div aria-hidden="true">◎ ✦ ◎</div>
+      </div>
+      <div class="rule"></div>
+    </div>
+
+    <div class="hero-inner wrap" id="heroInner">
+      <p class="hero-kicker"><b>Lin</b>'s</p>
+      <div class="title-stage" id="titleStage">
+        <div class="ghost" data-depth="14" aria-hidden="true">PORTFOLIO</div>
+        <svg class="splatter" style="left:-1%;top:6%;width:clamp(70px,11vw,150px);animation-delay:1.15s" viewBox="0 0 120 90" aria-hidden="true">
+          <g fill="#161410"><circle cx="34" cy="44" r="9"/><circle cx="18" cy="30" r="4"/><circle cx="52" cy="26" r="3"/><circle cx="60" cy="52" r="2.4"/><circle cx="12" cy="56" r="2.6"/><circle cx="44" cy="66" r="3.4"/><circle cx="74" cy="38" r="1.8"/><circle cx="26" cy="72" r="1.6"/><circle cx="84" cy="58" r="1.4"/><circle cx="6" cy="40" r="1.5"/></g>
+        </svg>
+        <svg class="splatter" style="right:0;bottom:2%;width:clamp(60px,9vw,120px);animation-delay:1.35s" viewBox="0 0 120 90" aria-hidden="true">
+          <g fill="#161410"><circle cx="80" cy="40" r="7"/><circle cx="98" cy="26" r="3.4"/><circle cx="62" cy="24" r="2.6"/><circle cx="52" cy="48" r="2"/><circle cx="102" cy="56" r="2.4"/><circle cx="72" cy="64" r="3"/><circle cx="40" cy="34" r="1.6"/><circle cx="90" cy="74" r="1.5"/></g>
+        </svg>
+        <h1 class="brush-title" aria-label="Portfolio">
+          <span class="ltr" style="--i:0;--r:-3deg;--y:0px;--s:1.06em">P</span><span class="ltr" style="--i:1;--r:2deg;--y:10px;--s:.82em">o</span><span class="ltr" style="--i:2;--r:-2deg;--y:-4px;--s:.94em">R</span><span class="ltr" style="--i:3;--r:3deg;--y:6px;--s:1em">T</span><span class="ltr" style="--i:4;--r:-4deg;--y:2px;--s:.86em">f</span><span class="ltr" style="--i:5;--r:2deg;--y:12px;--s:.8em">o</span><span class="ltr" style="--i:6;--r:-2deg;--y:-2px;--s:.9em">l</span><span class="ltr" style="--i:7;--r:3deg;--y:8px;--s:.84em">i</span><span class="ltr" style="--i:8;--r:-3deg;--y:0px;--s:1.02em">O</span>
+        </h1>
+        <svg class="brush-under" viewBox="0 0 900 64" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <filter id="rough"><feTurbulence type="fractalNoise" baseFrequency="0.035 0.14" numOctaves="3" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="17"/></filter>
+          </defs>
+          <path filter="url(#rough)" d="M14 44 C 200 14, 380 58, 560 34 C 700 16, 800 40, 886 24"/>
+        </svg>
+      </div>
+      <p class="hero-sub">I'm <strong>Lin</strong>, a website design &amp; development specialist creating
+        <strong>landing pages, business websites, portfolio sites and e-commerce stores</strong>
+        that help brands grow and sell online.</p>
+      <div class="hero-actions">
+        <a class="btn-ink magnet" href="#work">See the work ↓</a>
+        <a class="btn-ghost magnet" href="#contact">Start a project</a>
+      </div>
+      <span class="hero-note n1" data-depth="26">move your mouse —<br>it tilts in 3D ↘</span>
+      <span class="hero-note n2" data-depth="20">clean · fast ·<br>every device ✓</span>
+    </div>
+
+    <div class="hero-foot wrap" style="width:100%">
+      <div class="rule"></div>
+      <div class="meta-row">
+        <div>&lt;Lin.dev/&gt;</div>
+        <div class="avail"><i></i> Available for freelance</div>
+        <div>Scroll <span class="scroll-cue">↓</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MARQUEE ============ -->
+  <div class="marquee-zone" aria-hidden="true">
+    <div class="marquee"><div class="marquee-track" id="marqueeTrack"></div></div>
+  </div>
+
+  <!-- ============ WORK ============ -->
+  <section id="work">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <h2>Selected<br>Works</h2>
+        <p class="sec-note">concept pieces — your brand<br>goes in the frame →</p>
+        <span class="sec-index">01 / WORK</span>
+      </div>
+
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="landing">Landing pages</button>
+        <button class="filter-btn" data-filter="shop">E-commerce</button>
+        <button class="filter-btn" data-filter="portfolio">Portfolios</button>
+        <button class="filter-btn" data-filter="business">Business</button>
+      </div>
+
+      <div class="work-grid" id="workGrid">
+        <article class="card tilt rv" data-cat="landing">
+          <div class="shine"></div>
+          <div class="card-top"><span>№ 01 — Concept</span><span class="tag">Landing page</span></div>
+          <div class="mock"><div class="mock-bar"><i></i><i></i><i></i><span class="url">launchpad.page</span></div>
+            <div class="mock-body m-landing">
+              <div class="ring"></div>
+              <div class="big">GO<br><em>BIG.</em></div>
+              <span class="pill">Get started →</span>
+            </div>
+          </div>
+          <h3>Launchpad</h3>
+          <p>A one-page launch site built to do a single job: turn visitors into sign-ups. Big type, one clear offer, zero distractions.</p>
+          <div class="card-meta"><span>Hero + CTA</span><span>Fast load</span><span>Mobile-first</span></div>
+        </article>
+
+        <article class="card tilt rv" data-cat="shop">
+          <div class="shine"></div>
+          <div class="card-top"><span>№ 02 — Concept</span><span class="tag">E-commerce</span></div>
+          <div class="mock"><div class="mock-bar"><i></i><i></i><i></i><span class="url">maison.store</span></div>
+            <div class="mock-body"><div class="m-shop">
+              <div class="prod"><div class="shape s1"></div><div class="ln"></div><div class="ln short"></div></div>
+              <div class="prod"><div class="shape s2"></div><div class="ln"></div><div class="ln short"></div></div>
+              <div class="prod"><div class="shape s3"></div><div class="ln"></div><div class="ln short"></div></div>
+            </div></div>
+          </div>
+          <h3>Maison Store</h3>
+          <p>An online shop with a clean product grid, simple categories and a checkout flow that never gets in the customer's way.</p>
+          <div class="card-meta"><span>Product pages</span><span>Cart</span><span>Checkout</span></div>
+        </article>
+
+        <article class="card tilt rv" data-cat="portfolio">
+          <div class="shine"></div>
+          <div class="card-top"><span>№ 03 — Concept</span><span class="tag">Portfolio</span></div>
+          <div class="mock"><div class="mock-bar"><i></i><i></i><i></i><span class="url">studio.folio</span></div>
+            <div class="mock-body"><div class="m-folio">
+              <div class="tile t1"><span class="cap">selected work ↓</span></div>
+              <div class="col"><div class="tile t2"></div><div class="tile t3"></div></div>
+            </div></div>
+          </div>
+          <h3>Studio Folio</h3>
+          <p>A portfolio that lets the work speak — large imagery, editorial layout and motion that guides the eye from piece to piece.</p>
+          <div class="card-meta"><span>Gallery</span><span>Case pages</span><span>Motion</span></div>
+        </article>
+
+        <article class="card tilt rv" data-cat="business">
+          <div class="shine"></div>
+          <div class="card-top"><span>№ 04 — Concept</span><span class="tag">Business site</span></div>
+          <div class="mock"><div class="mock-bar"><i></i><i></i><i></i><span class="url">northwind.co</span></div>
+            <div class="mock-body m-biz">
+              <div class="row"><b>Northwind</b><span>Services&nbsp;&nbsp;About&nbsp;&nbsp;Contact</span></div>
+              <div class="head">We help local brands grow.</div>
+              <div class="cols"><div><i></i><i></i><i></i></div><div><i></i><i></i><i></i></div><div><i></i><i></i><i></i></div></div>
+            </div>
+          </div>
+          <h3>Northwind Co.</h3>
+          <p>A complete business website — services, story and contact — structured so customers find what they need in seconds.</p>
+          <div class="card-meta"><span>Multi-page</span><span>SEO-ready</span><span>Contact</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section id="services" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <h2>What I<br>Build</h2>
+        <p class="sec-note">tap one to open it up ↓</p>
+        <span class="sec-index">02 / SERVICES</span>
+      </div>
+
+      <div>
+        <div class="svc open">
+          <button class="svc-btn" aria-expanded="true"><span class="svc-num">/01</span><span class="svc-name">Landing <em>Pages</em></span><span class="svc-plus">+</span></button>
+          <div class="svc-panel"><div><div class="svc-body">
+            <p>One page, one goal. A landing page for your product, service or campaign — designed around a single call to action so visitors know exactly what to do next.</p>
+            <ul><li>Product &amp; service launches</li><li>Lead capture forms</li><li>Campaign pages</li><li>Conversion-focused layout</li></ul>
+          </div></div></div>
+        </div>
+        <div class="svc">
+          <button class="svc-btn" aria-expanded="false"><span class="svc-num">/02</span><span class="svc-name">Business <em>Websites</em></span><span class="svc-plus">+</span></button>
+          <div class="svc-panel"><div><div class="svc-body">
+            <p>A professional home for your business online — who you are, what you offer and how to reach you, presented cleanly on every screen size.</p>
+            <ul><li>Home, services &amp; about pages</li><li>Contact &amp; enquiry forms</li><li>Maps &amp; opening hours</li><li>Redesigns of existing sites</li></ul>
+          </div></div></div>
+        </div>
+        <div class="svc">
+          <button class="svc-btn" aria-expanded="false"><span class="svc-num">/03</span><span class="svc-name">Portfolio <em>Sites</em></span><span class="svc-plus">+</span></button>
+          <div class="svc-panel"><div><div class="svc-body">
+            <p>Show your work the way it deserves. Galleries, case-study pages and subtle motion that makes clients stop scrolling and start enquiring.</p>
+            <ul><li>Project galleries</li><li>Case-study pages</li><li>About &amp; CV sections</li><li>Booking / contact links</li></ul>
+          </div></div></div>
+        </div>
+        <div class="svc">
+          <button class="svc-btn" aria-expanded="false"><span class="svc-num">/04</span><span class="svc-name">E-commerce <em>Stores</em></span><span class="svc-plus">+</span></button>
+          <div class="svc-panel"><div><div class="svc-body">
+            <p>An online store that's easy to browse and even easier to buy from — clear product pages, a smooth cart and a checkout with no surprises.</p>
+            <ul><li>Product catalogue &amp; categories</li><li>Cart &amp; checkout flow</li><li>Mobile shopping experience</li><li>Store redesigns</li></ul>
+          </div></div></div>
+        </div>
+      </div>
+
+      <div class="process rv" aria-label="Process">
+        <div class="step"><span class="arr">→</span><div class="n">1</div><h4>Discover</h4><p>We talk goals, audience and what success looks like for your site.</p></div>
+        <div class="step"><span class="arr">→</span><div class="n">2</div><h4>Design</h4><p>Layout and look, shaped around your brand — clean and modern.</p></div>
+        <div class="step"><span class="arr">→</span><div class="n">3</div><h4>Build</h4><p>Fast, responsive development that works on phones, tablets and desktops.</p></div>
+        <div class="step"><span class="arr">✦</span><div class="n">4</div><h4>Launch</h4><p>Final checks, then your site goes live and starts working for you.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <h2>About<br>Lin</h2>
+        <span class="sec-index">03 / ABOUT</span>
+      </div>
+      <div class="about-grid">
+        <p class="statement" id="statement">I specialise in website design and development — clean, modern, fully responsive sites built around your business goals, not just made to look pretty. My strengths are attention to detail, clear communication, and helping brands grow their online presence and attract more customers.</p>
+        <div class="about-side rv">
+          <div class="badge-spin" aria-hidden="true">
+            <svg viewBox="0 0 160 160">
+              <defs><path id="circ" d="M80,80 m-62,0 a62,62 0 1,1 124,0 a62,62 0 1,1 -124,0"/></defs>
+              <text><textPath href="#circ">Lin.dev · Web Developer · Lin.dev · Web Developer ·</textPath></text>
+            </svg>
+            <div class="core">&lt;/&gt;</div>
+          </div>
+          <ul class="principles">
+            <li><b>Clean design</b><span>no clutter, ever</span></li>
+            <li><b>Fast loading</b><span>visitors don't wait</span></li>
+            <li><b>Every device</b><span>phone → desktop</span></li>
+            <li><b>Clear comms</b><span>you always know what's next</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact" style="padding-top:0">
+    <div class="wrap">
+      <div class="meta-row rv"><div>04 / Contact</div><div class="mid"><b>Got a project?</b></div><div>◎ ✦ ◎</div></div>
+      <div class="rule" style="margin-bottom:clamp(30px,6vw,60px)"></div>
+      <h2 class="contact-title rv">Let's Build<br>Yours</h2>
+      <p class="contact-sub rv">Tell me what you're making in three taps — I'll turn it into a ready-to-send
+        project brief you can paste straight into a message to me on Freelancer.</p>
+
+      <div class="brief">
+        <h3>✎ Project brief builder</h3>
+        <p class="q">1 · What do you need?</p>
+        <div class="chips" id="typeChips">
+          <button class="chip sel" data-v="a landing page">Landing page</button>
+          <button class="chip" data-v="a business website">Business website</button>
+          <button class="chip" data-v="a portfolio site">Portfolio site</button>
+          <button class="chip" data-v="an e-commerce store">E-commerce store</button>
+          <button class="chip" data-v="a redesign of my existing website">Redesign</button>
+        </div>
+        <p class="q">2 · What's the main goal?</p>
+        <div class="chips" id="goalChips">
+          <button class="chip sel" data-v="turn visitors into customers">More customers</button>
+          <button class="chip" data-v="sell products online">Sell online</button>
+          <button class="chip" data-v="showcase my work professionally">Showcase my work</button>
+          <button class="chip" data-v="build trust in my brand">Build trust</button>
+          <button class="chip" data-v="collect enquiries and leads">Get enquiries</button>
+        </div>
+        <p class="q">3 · Anything else? <span class="hand" style="font-size:1.15rem;color:var(--ink2)">(optional)</span></p>
+        <textarea id="briefExtra" placeholder="e.g. It's for my coffee shop — menu, photos and online ordering…"></textarea>
+        <div class="brief-out">
+          <h3>Your brief</h3>
+          <pre id="briefText"></pre>
+          <div class="brief-actions">
+            <button class="btn-ink magnet" id="copyBrief">Copy brief ⧉</button>
+            <span class="copy-note" id="copyNote">then paste it to Lin on Freelancer →</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-big" aria-hidden="true">&lt;Lin<span class="dot">.</span>dev/&gt;</div>
+    <div class="rule-double"></div>
+    <div class="meta-row">
+      <div>© 2026 Lin.dev</div>
+      <div class="mid"><span>Landing · Business · Portfolio · E-commerce</span></div>
+      <button id="toTop">Back to top ↑</button>
+    </div>
+  </div>
+</footer>
+
+<script src="three.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
